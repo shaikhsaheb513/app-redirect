@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Download App</title>
+<script>
+function redirect() {
+  var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+  if (/android/i.test(ua)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.saheb.grocery_app";
+  } 
+  else if (/iPhone|iPad|iPod/i.test(ua)) {
+      window.location.href = "https://apps.apple.com/in/app/vt-bazaar/id6752717081";
+  } 
+  else {
+      // optional fallback for desktop
+      window.location.href = "https://play.google.com/store/apps/details?id=com.saheb.grocery_app";
+  }
+}
+window.onload = redirect;
+</script>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+  <h2>Redirecting to app store...</h2>
+</body>
+</html>
